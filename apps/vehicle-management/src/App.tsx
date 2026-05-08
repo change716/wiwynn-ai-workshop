@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { AuthProvider } from '@/contexts/AuthContext'
 import { ProtectedRoute } from '@/components/ProtectedRoute'
@@ -8,6 +9,8 @@ import { DashboardPage } from '@/pages/DashboardPage'
 import { VehiclesPage } from '@/pages/VehiclesPage'
 import { EmployeesPage } from '@/pages/EmployeesPage'
 import { Toaster } from '@/components/ui/sonner'
+
+const AuditLogPage = lazy(() => import('@/pages/AuditLog').then(m => ({ default: m.AuditLog })))
 
 export default function App() {
   return (
@@ -21,6 +24,11 @@ export default function App() {
               <Route path="/vehicles" element={<VehiclesPage />} />
               <Route element={<AdminRoute />}>
                 <Route path="/employees" element={<EmployeesPage />} />
+                <Route path="/audit-log" element={
+                  <Suspense fallback={null}>
+                    <AuditLogPage />
+                  </Suspense>
+                } />
               </Route>
             </Route>
           </Route>
