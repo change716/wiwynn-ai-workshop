@@ -1,0 +1,61 @@
+schema: spec-driven
+
+context: |
+  ## 專案概述
+  AI 課程工作坊專案，包含兩個子專案：
+  1. 根目錄：Node.js Agent Skills 練習專案（ESLint + Jest）
+  2. apps/vehicle-management：車輛管理系統 React 前端
+
+  ## 技術堆疊（apps/vehicle-management）
+  - Vite 8 + React 19 + TypeScript 6（strict mode，ignoreDeprecations: "6.0"）
+  - React Router v7（nested routes，Outlet-based layouts）
+  - shadcn/ui（style: base-nova）+ Tailwind CSS v4（@tailwindcss/vite plugin）
+  - MSW v2（browser service worker，開發模式攔截所有 /api/* 請求）
+  - Recharts（透過 shadcn ChartContainer 封裝使用）
+  - Lucide React（圖示庫）
+  - Sonner（toast 通知）
+  - 路徑別名：`@/` → `src/`
+
+  ## 認證與角色
+  - 兩種角色：admin（管理者）、user（一般使用者）
+  - 登入狀態存於 localStorage（key: "auth"，值: { token, role, username }）
+  - AuthContext 提供全域 user / login / logout
+  - ProtectedRoute：未登入重導向 /login
+  - AdminRoute：非 admin 重導向 /dashboard
+
+  ## Mock API 慣例
+  - 所有 API handler 放於 src/mocks/handlers/
+  - 資料以 in-memory array 定義於 src/mocks/data/（重整後重置）
+  - REST 路徑格式：/api/<resource>，支援 GET / POST / PUT /:id / DELETE /:id
+  - POST 回傳 201，DELETE 回傳 204（無 body），找不到回傳 404
+
+  ## 程式碼慣例
+  - 所有 React 元件使用具名 export（named export），不使用 default export
+  - 頁面元件放於 src/pages/，共用元件放於 src/components/
+  - shadcn 元件放於 src/components/ui/（透過 `npx shadcn@latest add` 新增）
+  - TypeScript：明確標註 async function 回傳型別；fetch response 用 `as` 明確型別斷言
+  - 使用 Conventional Commits 格式（feat / fix / chore / docs / refactor）
+  - Pre-commit hook 並行執行 lint + test，兩者都必須通過
+
+  ## OpenSpec 慣例
+  - 每個新功能建立獨立 change，capability 名稱使用 kebab-case
+  - Tasks 粒度：每個 task 在單一 session 內可完成
+  - Specs 使用 SHALL/MUST 表示強制需求，每個 requirement 至少一個 scenario
+
+rules:
+  proposal:
+    - 以繁體中文撰寫
+    - Capabilities 名稱使用 kebab-case，與實際 src/ 目錄結構對應
+    - 明確區分前端頁面變更與 MSW handler 變更
+  design:
+    - 以繁體中文撰寫
+    - 每個技術決策需說明「為何選擇此方案」及「捨棄的替代方案」
+    - 若涉及新 API endpoint，需列出完整的 HTTP method + path + request/response 格式
+  specs:
+    - 以繁體中文撰寫 requirement 與 scenario 描述
+    - 每個 scenario 的 WHEN/THEN 需具體到可作為測試案例
+    - UI 相關 requirement 需說明觸發元素（按鈕名稱、欄位名稱）
+  tasks:
+    - 以繁體中文撰寫 task 描述
+    - 每個 task 對應單一檔案或單一功能點，粒度不超過 30 分鐘
+    - 最後一個 group 為驗收確認（功能正確性 + 角色權限）

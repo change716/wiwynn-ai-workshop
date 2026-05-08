@@ -1,3 +1,36 @@
-node_modules
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Build output ──────────────────────────────────────────────────────────────
+dist/
+dist-ssr/
+
+# ── Environment ───────────────────────────────────────────────────────────────
 .env
+.env.local
+.env.*.local
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
 .DS_Store
+Thumbs.db
+*.suo
+*.sw?
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# ── TypeScript cache ──────────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ── Test / Coverage ───────────────────────────────────────────────────────────
+coverage/
+
+# ── 版本控制說明（以下目錄明確納入版控，請勿新增至此）────────────────────────
+# .claude/    ← Claude Code 設定、hooks、skills
+# openspec/   ← OpenSpec 變更管理、specs、歸檔紀錄

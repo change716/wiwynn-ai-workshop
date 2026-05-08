@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec new *)",
+      "Bash(openspec status *)",
+      "Bash(openspec instructions *)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init -d)",
+      "Bash(npx shadcn@latest add input card dialog table form badge chart select label sonner)",
+      "Bash(npx shadcn@latest add form)",
+      "Bash(npx msw *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(f\\\\\"complete: {d['progress']['complete']}/{d['progress']['total']}\\\\\"\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(openspec list *)",
+      "Bash(open http://localhost:5173)",
+      "Bash(xargs kill)"
+    ]
+  }
+}

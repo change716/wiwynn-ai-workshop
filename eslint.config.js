@@ -26,6 +26,12 @@ export default [
     },
   },
   {
-    ignores: ["node_modules/", "coverage/"],
+    ignores: [
+      "node_modules/",
+      "coverage/",
+      "apps/*/node_modules/",
+      "apps/*/dist/",
+      "apps/*/@/",
+    ],
   },
 ];

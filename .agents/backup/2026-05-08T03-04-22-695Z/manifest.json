@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "createdAt": "2026-05-08T03:04:23.885Z",
+  "scope": "project",
+  "operation": "change-to-agents",
+  "entries": [
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.agents/commands",
+      "kind": "dir",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.claude/commands",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.agents/hooks",
+      "kind": "dir",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.claude/hooks",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.claude/skills",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.github/skills",
+      "kind": "symlink",
+      "action": "create"
+    }
+  ]
+}

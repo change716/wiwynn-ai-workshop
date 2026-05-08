@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "createdAt": "2026-05-08T03:06:16.558Z",
+  "scope": "project",
+  "operation": "change-to-agents",
+  "entries": [
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.factory/commands",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.codex/prompts",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.opencode/commands",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.cursor/commands",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.gemini/commands",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.agent/workflows",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.factory/hooks",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.factory/skills",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.codex/skills",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.opencode/skills",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.cursor/skills",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.gemini/skills",
+      "kind": "symlink",
+      "action": "create"
+    },
+    {
+      "originalPath": "/Users/changechiang/workspace/20260508/wiwynn-ai-workshop/.agent/skills",
+      "kind": "symlink",
+      "action": "create"
+    }
+  ]
+}
