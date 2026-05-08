@@ -1,13 +1,14 @@
 import { Outlet, NavLink, useNavigate } from 'react-router-dom'
 import { useAuth } from '@/contexts/AuthContext'
 import { Button } from '@/components/ui/button'
-import { Car, LayoutDashboard, Users, LogOut } from 'lucide-react'
+import { Car, LayoutDashboard, Users, LogOut, ClipboardList } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const navItems = [
   { to: '/dashboard', label: '儀表板', icon: LayoutDashboard, adminOnly: false },
   { to: '/vehicles', label: '車輛管理', icon: Car, adminOnly: false },
   { to: '/employees', label: '員工管理', icon: Users, adminOnly: true },
+  { to: '/audit-log', label: '稽核紀錄', icon: ClipboardList, adminOnly: true },
 ]
 
 export function Layout() {
