@@ -17,7 +17,8 @@
       "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
       "Bash(openspec list *)",
       "Bash(open http://localhost:5173)",
-      "Bash(xargs kill)"
+      "Bash(xargs kill)",
+      "Bash(git status *)"
     ]
   }
 }
